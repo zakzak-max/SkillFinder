@@ -1,0 +1,101 @@
+ID,Company_Name,City,Internship_Field,Required_Skills,Minimum_GPA,Duration,Website_URL
+1,PLN Icon Plus SBU RJBTG,Semarang,Network Engineering,"Cisco, TCP/IP, Network Troubleshooting, Linux",Unknown,Unknown,https://plniconplus.co.id
+2,Diskominfo Kota Semarang,Semarang,Web Development,"HTML, CSS, PHP, MySQL, Laravel",Unknown,Unknown,https://diskominfo.semarangkota.go.id
+3,Telkom Witel Semarang,Semarang,Network Engineering,"TCP/IP, Cisco, Network Troubleshooting, Fiber Optic",Unknown,Unknown,https://www.telkom.co.id
+4,Azura Labs,Semarang,Web Development,"JavaScript, React, Node.js, Git",Unknown,Unknown,https://azuralabs.id
+5,FORMULATRIX (PT Promanufacture Indonesia),Salatiga,Web Development,"JavaScript, Node.js, Git, SQL",Unknown,Unknown,https://formulatrix.com
+6,Diskominfo SP Kota Surakarta,Surakarta,Web Development,"HTML, CSS, PHP, MySQL, Laravel",Unknown,Unknown,https://diskominfosp.surakarta.go.id
+7,Dinkominfo Kabupaten Banyumas,Purwokerto,Network Engineering,"TCP/IP, Mikrotik, Network Troubleshooting, Linux",Unknown,Unknown,https://dinkominfo.banyumaskab.go.id
+8,Diskominfo Kabupaten Kebumen,Kebumen,Web Development,"HTML, CSS, PHP, MySQL",Unknown,Unknown,https://kominfo.kebumenkab.go.id
+9,PT Global Media Data Prima (GMDP),Karanganyar,Network Engineering,"TCP/IP, Mikrotik, Network Troubleshooting",Unknown,Unknown,https://gmdp.net.id
+10,Imperial Healthtech,Semarang,Mobile Development,"Flutter, Dart, REST API, Git",Unknown,Unknown,https://imperialhealthtech.com
+11,Diskominfo Kabupaten Klaten,Klaten,Web Development,"HTML, CSS, PHP, MySQL, Laravel",Unknown,Unknown,https://diskominfo.klaten.go.id
+12,Dinkominfo Kabupaten Purbalingga,Purbalingga,Network Engineering,"TCP/IP, Network Troubleshooting, Linux, Mikrotik",Unknown,Unknown,https://dinkominfo.purbalinggakab.go.id
+13,"Dinas Komunikasi, Informatika dan Statistik Kabupaten Brebes",Brebes,Web Development,"HTML, CSS, PHP, MySQL, Git",Unknown,Unknown,https://dinkominfotik.brebeskab.go.id
+14,Dinas Komunikasi dan Informatika Kabupaten Tegal,Tegal,Web Development,"HTML, CSS, PHP, Laravel, MySQL",Unknown,Unknown,https://data.tegalkab.go.id
+15,PT Kereta Api Indonesia (Persero) Daop 4 Semarang,Semarang,Web Development,"HTML, CSS, PHP, MySQL",Unknown,Unknown,https://www.kai.id
+16,BPS Kabupaten Purbalingga,Purbalingga,Web Development,"HTML, CSS, PHP, MySQL, Laravel",Unknown,Unknown,https://purbalinggakab.bps.go.id
+17,Puskomedia Indonesia,Purwokerto,Mobile Development,"Java, Kotlin, Android Studio, REST API, Git",Unknown,Unknown,https://puskomedia.id
+18,Dinas Komunikasi dan Informatika Kabupaten Demak,Demak,Web Development,"HTML, CSS, PHP, MySQL, Git",Unknown,Unknown,http://dinkominfo.demakkab.go.id
+19,"Dinas Komunikasi, Informatika dan Statistik Kota Magelang",Magelang,Cybersecurity,"Penetration Testing, Vulnerability Assessment, Information Security, Linux",Unknown,Unknown,https://magelangkota.go.id
+20,PT Telkom Indonesia Witel Purwokerto,Purwokerto,Network Engineering,"TCP/IP, Network Troubleshooting, Fiber Optic, Linux",Unknown,Unknown,https://www.telkom.co.id
+21,PT Telkom Indonesia Witel Tegal,Tegal,Network Engineering,"TCP/IP, Network Troubleshooting, Fiber Optic, Routing & Switching",Unknown,Unknown,https://www.telkom.co.id
+22,Gameloft Indonesia,Yogyakarta,Mobile Development,"C++, C#, Unity, Mobile Game Programming, Git",Unknown,Unknown,https://www.gameloft.com
+23,PT Javan Cipta Solusi,Yogyakarta,Web Development,"PHP, Laravel, JavaScript, PostgreSQL, Git",Unknown,Unknown,https://javan.co.id
+24,PT Gamatechno Indonesia,Yogyakarta,Web Development,"PHP, Java, JavaScript, MySQL, REST API",Unknown,Unknown,https://www.gamatechno.com
+25,PT Qwords Company International,Yogyakarta,Network Engineering,"Linux, TCP/IP, Server Administration, DNS, Bash",Unknown,Unknown,https://qwords.com
+26,PT AccelByte Indonesia,Yogyakarta,Web Development,"Go, REST API, Docker, PostgreSQL, Git",Unknown,Unknown,https://accelbyte.io
+27,PT Gits Indonesia (Cabang Yogyakarta),Yogyakarta,Mobile Development,"Flutter, Kotlin, Swift, REST API, Git",Unknown,Unknown,https://gits.id
+28,PT Widya Informasi Nusantara (Widya Robotics),Yogyakarta,Data Science,"Python, OpenCV, TensorFlow, Machine Learning, Git",Unknown,Unknown,https://widyarobotics.com
+29,PT Jogjacamp,Yogyakarta,Web Development,"HTML, CSS, PHP, CodeIgniter, MySQL",Unknown,Unknown,https://www.jogjacamp.com
+30,PT Timedoor Indonesia (Cabang Yogyakarta),Yogyakarta,Web Development,"HTML, CSS, JavaScript, Laravel, React",Unknown,Unknown,https://timedoor.net
+31,Dinas Komunikasi dan Informatika DIY,Yogyakarta,Cybersecurity,"Information Security, Linux, Vulnerability Assessment, Network Security",Unknown,Unknown,https://diskominfo.jogjaprov.go.id
+32,Dinas Komunikasi dan Informatika Kota Yogyakarta,Yogyakarta,Web Development,"PHP, Laravel, MySQL, REST API, Git",Unknown,Unknown,https://kominfo.jogjakota.go.id
+33,Dinas Komunikasi dan Informatika Kabupaten Sleman,Sleman,Network Engineering,"TCP/IP, Mikrotik, Fiber Optic, Network Troubleshooting",Unknown,Unknown,https://kominfo.slemankab.go.id
+34,Dinas Komunikasi dan Informatika Kabupaten Bantul,Bantul,Web Development,"HTML, CSS, PHP, Laravel, PostgreSQL",Unknown,Unknown,https://diskominfo.bantulkab.go.id
+35,Dinas Komunikasi dan Informatika Kabupaten Kulon Progo,Kulon Progo,Network Engineering,"TCP/IP, Mikrotik, Linux, Network Troubleshooting",Unknown,Unknown,https://diskominfo.kulonprogokab.go.id
+36,Dinas Komunikasi dan Informatika Kabupaten Gunungkidul,Gunungkidul,Web Development,"HTML, CSS, PHP, MySQL, CodeIgniter",Unknown,Unknown,https://kominfo.gunungkidulkab.go.id
+37,PT Global Intermedia Nusantara,Yogyakarta,Web Development,"PHP, Laravel, JavaScript, MySQL, Git",Unknown,Unknown,https://gi.co.id
+38,PT Refactory (Refactory.id),Yogyakarta,Mobile Development,"React Native, Flutter, JavaScript, REST API, Git",Unknown,Unknown,https://refactory.id
+39,PT Boer Technology (Btech Yogyakarta),Yogyakarta,Network Engineering,"Linux, OpenStack, Kubernetes, TCP/IP, Cloud Infrastructure",Unknown,Unknown,https://btech.id
+40,PT Widya Analytic,Yogyakarta,Data Science,"Python, SQL, Data Analysis, Pandas, Data Visualization",Unknown,Unknown,https://widyaanalytic.com
+41,PT Sadasa Akademi Indonesia,Yogyakarta,Data Science,"Python, R, SQL, Machine Learning, Data Mining",Unknown,Unknown,https://sadasa.id
+42,Dinas Komunikasi dan Informatika Provinsi Jawa Tengah,Semarang,Cybersecurity,"Information Security, Linux, Vulnerability Assessment, Network Monitoring",Unknown,Unknown,https://diskominfo.jatengprov.go.id
+43,PT Nexa (PT Jaringan Putra Nusantara),Semarang,Network Engineering,"Mikrotik, Cisco, BGP, Fiber Optic, TCP/IP",Unknown,Unknown,https://nexa.net.id
+44,PT Phapros Tbk,Semarang,Web Development,"PHP, JavaScript, SQL Server, HTML, CSS",Unknown,Unknown,https://www.phapros.co.id
+45,PT Pelabuhan Indonesia (Persero) Regional 3 Semarang,Semarang,Network Engineering,"TCP/IP, Network Troubleshooting, Cisco, Fiber Optic",Unknown,Unknown,https://pelindo.co.id
+46,PT Pertamina Patra Niaga Regional Jawa Bagian Tengah,Semarang,Data Science,"Python, SQL, Power BI, Excel, Data Analytics",Unknown,Unknown,https://pertaminapatraniaga.com
+47,PT Nocola IoT Solution,Semarang,Mobile Development,"Flutter, Android Studio, REST API, MQTT, Git",Unknown,Unknown,https://nocola.co.id
+48,PT Crocodic Studio Indonesia,Semarang,Mobile Development,"Kotlin, Swift, Flutter, REST API, Git",Unknown,Unknown,https://crocodic.com
+49,BPS Provinsi Jawa Tengah,Semarang,Data Science,"Python, R, SQL, Statistical Analysis, Data Visualization",Unknown,Unknown,https://jateng.bps.go.id
+50,PT Mora Telematika Indonesia (Moratelindo Semarang),Semarang,Network Engineering,"Fiber Optic, TCP/IP, Routing & Switching, Network Troubleshooting",Unknown,Unknown,https://www.moratelindo.co.id
+51,Dinas Komunikasi dan Informatika Kabupaten Semarang,Ungaran,Web Development,"HTML, CSS, PHP, Laravel, MySQL",Unknown,Unknown,https://diskominfo.semarangkab.go.id
+52,Dinas Komunikasi dan Informatika Kota Salatiga,Salatiga,Web Development,"HTML, CSS, PHP, Laravel, MySQL",Unknown,Unknown,https://diskominfo.salatiga.go.id
+53,PT Solo Abadi Indonesia,Surakarta,Web Development,"WordPress, PHP, JavaScript, MySQL, Git",Unknown,Unknown,https://soloabadi.com
+54,PT Kusuma Hadi Santosa (Dan Liris Group),Sukoharjo,Network Engineering,"TCP/IP, Windows Server, Mikrotik, Network Troubleshooting",Unknown,Unknown,https://www.danliris.com
+55,Dinas Komunikasi dan Informatika Kabupaten Boyolali,Boyolali,Web Development,"HTML, CSS, PHP, Laravel, MySQL",Unknown,Unknown,https://diskominfo.boyolali.go.id
+56,Dinas Komunikasi dan Informatika Kabupaten Sragen,Sragen,Cybersecurity,"Network Security, Linux, Vulnerability Assessment, Information Security",Unknown,Unknown,https://diskominfo.sragenkab.go.id
+57,Dinas Komunikasi dan Informatika Kabupaten Wonogiri,Wonogiri,Network Engineering,"TCP/IP, Mikrotik, Network Troubleshooting, Fiber Optic",Unknown,Unknown,https://diskominfo.wonogirikab.go.id
+58,Dinas Komunikasi dan Informatika Kabupaten Karanganyar,Karanganyar,Web Development,"HTML, CSS, PHP, CodeIgniter, MySQL",Unknown,Unknown,https://diskominfo.karanganyarkab.go.id
+59,PT Djarum (IT & Data Division Kudus),Kudus,Data Science,"Python, SQL, Power BI, Machine Learning, Data Processing",Unknown,Unknown,https://www.djarum.com
+60,PT Pura Barutama (Pura Group),Kudus,Network Engineering,"TCP/IP, Cisco, Linux, Network Troubleshooting, Server",Unknown,Unknown,https://www.puragroup.com
+61,Dinas Komunikasi dan Informatika Kabupaten Kudus,Kudus,Web Development,"HTML, CSS, PHP, CodeIgniter, MySQL",Unknown,Unknown,https://diskominfo.kuduskab.go.id
+62,Dinas Komunikasi dan Informatika Kabupaten Jepara,Jepara,Web Development,"HTML, CSS, PHP, Laravel, MySQL",Unknown,Unknown,https://diskominfo.jepara.go.id
+63,Dinas Komunikasi dan Informatika Kabupaten Pati,Pati,Network Engineering,"TCP/IP, Mikrotik, Network Troubleshooting, Linux",Unknown,Unknown,https://diskominfo.patikab.go.id
+64,Dinas Komunikasi dan Informatika Kabupaten Kendal,Kendal,Web Development,"HTML, CSS, PHP, Laravel, MySQL",Unknown,Unknown,https://diskominfo.kendalkab.go.id
+65,Dinas Komunikasi dan Informatika Kabupaten Batang,Batang,Cybersecurity,"Information Security, Linux, Web Security, Vulnerability Assessment",Unknown,Unknown,https://diskominfo.batangkab.go.id
+66,Dinas Komunikasi dan Informatika Kota Pekalongan,Pekalongan,Web Development,"HTML, CSS, PHP, CodeIgniter, MySQL",Unknown,Unknown,https://dinkominfo.pekalongankota.go.id
+67,Dinas Komunikasi dan Informatika Kabupaten Pemalang,Pemalang,Network Engineering,"TCP/IP, Mikrotik, Network Troubleshooting, Linux",Unknown,Unknown,https://diskominfo.pemalangkab.go.id
+68,Dinas Komunikasi dan Informatika Kabupaten Cilacap,Cilacap,Web Development,"HTML, CSS, PHP, Laravel, MySQL",Unknown,Unknown,https://diskominfo.cilacapkab.go.id
+69,PT Kilang Pertamina Internasional RU IV Cilacap,Cilacap,Cybersecurity,"Network Security, Information Security, Linux, SIEM Monitoring",Unknown,Unknown,https://kpi.pertamina.com
+70,Dinas Komunikasi dan Informatika Kabupaten Banjarnegara,Banjarnegara,Web Development,"HTML, CSS, PHP, MySQL, Git",Unknown,Unknown,https://dinkominfo.banjarnegarakab.go.id
+71,Dinas Komunikasi dan Informatika Kabupaten Temanggung,Temanggung,Data Science,"Python, SQL, Excel, Data Processing, Data Visualization",Unknown,Unknown,https://dinkominfo.temanggungkab.go.id
+72,PT Metafora Indonesia Teknologi (IDMETAFORA),Sleman,Web Development,"HTML, CSS, WordPress, SEO, Content Management",Unknown,Unknown,https://idmetafora.com/
+73,PLN Icon Plus KP Yogyakarta,Yogyakarta,Network Engineering,"TCP/IP, Network Troubleshooting, Linux, Cisco",Unknown,Unknown,https://plniconplus.co.id/
+74,PT Telkom Akses Pugeran Yogyakarta,Yogyakarta,Network Engineering,"Fiber Optic, FTTH, TCP/IP, Network Troubleshooting",Unknown,Unknown,https://www.telkomakses.co.id/
+75,PT Telkom Akses Surakarta (Witel Solo),Surakarta,Network Engineering,"Fiber Optic, FTTH, TCP/IP, Network Troubleshooting",Unknown,Unknown,https://www.telkomakses.co.id/
+76,PT Telkom Akses Purwokerto,Purwokerto,Network Engineering,"Fiber Optic, TCP/IP, Network Troubleshooting, Linux",Unknown,Unknown,https://www.telkomakses.co.id/
+77,PT Telkom Indonesia Witel Yogyakarta,Yogyakarta,Network Engineering,"TCP/IP, Fiber Optic, Network Troubleshooting, Routing & Switching",Unknown,Unknown,https://www.telkom.co.id/
+78,PT GIT Solution,Yogyakarta,Web Development,"Software Testing, Test Case, HTML, CSS, JavaScript",Unknown,Unknown,https://gitsolution.co.id/
+79,Oemah Website,Purwokerto,Web Development,"HTML, CSS, JavaScript, UI Design, Git",Unknown,Unknown,https://oemahwebsite.com/
+80,Duxeos Software House,Surakarta,Web Development,"PHP, CodeIgniter, MySQL, HTML, CSS",Unknown,Unknown,http://duxeos.com/
+81,PT Hablun Citramas Persada,Purwokerto,Web Development,"Black Box Testing, Software Testing, Test Case, Documentation",Unknown,Unknown,https://habluncitramaspersada.com/
+82,PT Tourezia,Yogyakarta,Web Development,"HTML, CSS, JavaScript, Front-end, Git",Unknown,Unknown,https://tourezia.com/
+83,Seven Tech (Seven Inc.),Yogyakarta,Web Development,"WordPress, Laravel, PHP, HTML, CSS",Unknown,Unknown,https://seveninc.web.id/
+84,PT Meetaza Prawira Media,Sleman,Web Development,"JavaScript, Front-end, REST API, Git, HTML, CSS",Unknown,Unknown,https://meetaza.com/
+85,PT Wesclic Indonesia Neotech,Bantul,Web Development,"Web Development, Unit Testing, Bug Fixing, Git",Unknown,Unknown,https://wesclic.com/
+86,Run System (Sukses Solusi),Sleman,Web Development,"HTML, CSS, JavaScript, PHP, Git",Unknown,Unknown,https://runsystem.id/
+87,PT Quantum Edukasindo Paradigma,Sleman,Web Development,"HTML, CSS, Web Design, UI/UX, Git",Unknown,Unknown,https://qep.co.id/
+88,#ARPATEAM,Yogyakarta,Web Development,"HTML, CSS, JavaScript, Front-end, Git",Unknown,Unknown,https://www.arpateam.com/
+89,PT Stechoq Robotika Indonesia,Sleman,Web Development,"PHP, JavaScript, Git, Software Development, REST API",Unknown,Unknown,https://stechoq.com/
+90,Tayyiba Group,Surakarta,Data Science,"SQL Server, Redis, Data Analysis, Dashboard, Excel",Unknown,Unknown,https://www.kitalulus.com/company/tayyiba-group-r2nd
+91,PT Asta Berkah Autonomous,Semarang,Data Science,"Python, Robotics, Artificial Intelligence, Automation, Git",Unknown,Unknown,http://www.abarobotics.com/
+92,PT Gama Multi Usaha Mandiri (GMUM),Sleman,Cybersecurity,"Penetration Testing, Vulnerability Assessment, Linux, Cloud Security, Information Security",Unknown,Unknown,https://gamamulti.com/
+93,Synapsis.id,Yogyakarta,Mobile Development,"Flutter, Dart, REST API, Git, iOS/Android",Unknown,Unknown,https://synapsis.id/
+94,PT Teknologi Kode Indonesia,Yogyakarta,Mobile Development,"Flutter, Android Studio, Git, REST API, Kotlin",Unknown,Unknown,https://tlab.co.id/
+95,Sinergimp,Ungaran,Web Development,"PHP, CodeIgniter, jQuery, MySQL, Git",Unknown,Unknown,https://glints.com/id/opportunities/jobs/iot-engineer-intern/
+96,CV Agraprima Indonesia,Semarang,Web Development,"Programming, SQL, Git, Web Development, ERP",Unknown,Unknown,https://glints.com/companies/cv-agraprima-indonesia/db3ce769-e15e-403f-a4c3-ffa903422ed3
+97,Retail Solution,Sleman,Web Development,"Software Development, Git, SQL, Web Development, REST API",Unknown,Unknown,https://glints.com/id/en/companies/retail-solution/141ab350-2656-4907-a2c0-873d6a1b059e
+98,PT Sam Kyung Jaya Garments,Ungaran,Web Development,"PHP, SQL, Web Development, Git, ERP",Unknown,Unknown,https://samkyungjaya.blogspot.com/
+99,Mitra Sehat Maju Sentosa,Sukoharjo,Network Engineering,"TCP/IP, Network Troubleshooting, Hardware Maintenance, Windows Server, IT Support",Unknown,Unknown,https://companieshouse.id/mitra-sehat-maju-sentosa
+100,Akarindo Tech,Semarang,Network Engineering,"Help Desk, Technical Support, Network Troubleshooting, Implementation, Documentation",Unknown,Unknown,https://glints.com/id/companies/akarindo-tech/28d7b1f0-9f28-4890-87fb-798626fb5fe3
